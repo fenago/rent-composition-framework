@@ -230,7 +230,7 @@ Elicitation says exposure *falls* with seniority. Measurement says exposure *ris
 
 **We reported this honestly.** The explanation (in Section 4.3a and Section 8) is that O*NET task inventories describe *what work exists in the occupation* but not *how time is allocated across tasks by tier*. A senior engineer might spend 40% of her time on one O*NET task; a junior only 5%. Our tier-weighting classifier can't capture that time-allocation difference from an occupation-level inventory.
 
-So the measurement reveals the framework's limit: **scalar scores can be measured from occupation-level data; tier stratification needs time-allocation data**. That's a useful methodological finding about the framework itself, not a contradiction of the Builder's Paradox. The Builder's Paradox prediction rests on the 2023–2025 labor-market data we document in Section 4.3 (Stanford's 67% decline in entry-level tech postings, Levels.fyi compensation data showing widening tier gaps, etc.) — not on the O*NET tier-stratified measurement.
+So the measurement reveals the framework's limit: **scalar scores can be measured from occupation-level data; tier stratification needs time-allocation data**. That's a useful methodological finding about the framework itself, not a contradiction of the Builder's Paradox. The Builder's Paradox prediction rests on the 2023–2025 labor-market data we document in Section 4.3 (the decline in entry-level tech postings, Levels.fyi compensation data showing widening tier gaps, etc.) — not on the O*NET tier-stratified measurement.
 
 ---
 
@@ -311,7 +311,7 @@ Because the O*NET measurement found Process rent was 0.20 of SE compensation, no
 
 ### Why we didn't remove the tier-stratified SE prediction after the measurement contradicted it
 
-Because the contradiction is about *data scope*, not about the prediction's underlying logic. O*NET is an occupation-level inventory and can't distinguish tier-level time allocation. The labor-market signals we document in Section 4.3 (Stanford's 67% decline in entry-level postings, Levels.fyi compensation tier widening, 20% decline in 22–25-year-old software developer employment) directly support the barbell prediction. Those are realized data, not just informed guesses. The framework's tier prediction is supported by labor-market evidence and limited by measurement tooling — we said both, transparently.
+Because the contradiction is about *data scope*, not about the prediction's underlying logic. O*NET is an occupation-level inventory and can't distinguish tier-level time allocation. The labor-market signals we document in Section 4.3 (the decline in entry-level postings, Levels.fyi compensation tier widening, 20% decline in 22–25-year-old software developer employment) directly support the barbell prediction. Those are realized data, not just informed guesses. The framework's tier prediction is supported by labor-market evidence and limited by measurement tooling — we said both, transparently.
 
 ### Why we chose SR as the primary submission target instead of IEEE Access
 
@@ -359,7 +359,7 @@ This paper has three audiences.
 | AEC simulation results | Agent-based model | 500 agents, 11 α levels, 50 MC seeds, 20-year horizon |
 | Inter-prompt reliability (r = 0.85) | 5 held-out tasks re-classified with alternate prompt | Pearson correlation across (task × channel) pairs |
 | Community college enrollment data | NSCRC Current Term Enrollment Estimates | Primary-source reporting |
-| Industry hiring data | Stanford, Stack Overflow, Indeed Hiring Lab, Levels.fyi | Primary-source reporting |
+| Industry hiring data | Stack Overflow, Indeed Hiring Lab, Levels.fyi | Primary-source reporting |
 | Construction fee calibration | CMAA, AGC, AIA annual surveys | Primary-source reporting |
 
 ---
